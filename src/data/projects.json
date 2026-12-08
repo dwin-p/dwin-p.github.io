@@ -90,14 +90,14 @@
       "title": "Compliant Gripper & Wrist",
       "slug": "gripper-wrist",
       "date": "Fall 2026 – Present",
-      "status": "Prototype CAD",
-      "description": "Iterating servo linkages, compliant finger supports, and wrist/encoder interfaces around measured hardware. Physical fit and motion checks are the next step.",
+      "status": "Integrated prototype",
+      "description": "I built the compliant gripper and wrist for our team’s continuum arm. The demo shows the gripper holding a block as the arm moves. I also show how I found and cleared a mounting screw interference in the wrist.",
       "tags": [
         "Mechanical Design",
         "CAD",
         "Hardware Integration"
       ],
-      "image": "/images/projects/gripper-wrist/01_three_finger_prototype.png"
+      "image": "/media/gripper-wrist/assembly-card.webp"
     },
     {
       "title": "Y-Zipper Mechanism",

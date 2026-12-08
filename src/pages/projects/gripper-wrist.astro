@@ -3,9 +3,89 @@ import SiteHeader from "../../components/SiteHeader.astro";
 import SiteFooter from "../../components/SiteFooter.astro";
 import SiteHead from "../../components/SiteHead.astro";
 import ProjectNavigation from "../../components/ProjectNavigation.astro";
+const title = "Compliant Gripper & Wrist for a Continuum Arm | Daniel Winfield";
+const description = "A two-finger gripper built for a tendon-driven continuum arm. Prototype footage, wrist CAD, and how I diagnosed and cleared interference at the wrist.";
 ---
-<!doctype html><html lang="en"><head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width" /><title>Compliant Gripper &amp; Wrist | Daniel Winfield</title><meta name="description" content="Daniel Winfield’s ongoing compliant gripper and wrist development: measured hardware interfaces, prototype CAD, and planned fit checks." /><link rel="stylesheet" href="/styles/research.css" /><link rel="stylesheet" href="/styles/evidence.css" /><SiteHead title={"Compliant Gripper & Wrist | Daniel Winfield"} description={"Daniel Winfield’s ongoing compliant gripper and wrist development: measured hardware interfaces, prototype CAD, and planned fit checks."} path={"/projects/gripper-wrist/"} />
-</head><body id="top"><a class="skip-link" href="#main">Skip to content</a><SiteHeader section="projects" /><main id="main"><section class="research-hero"><div><p class="eyebrow">Mechanical Design · Component Fit · Prototyping</p><h1>Compliant Gripper &amp; Wrist</h1><p class="subtitle">Prototype CAD and Hardware Integration Planning</p><p class="hero-intro">Developing a modular gripper with compliant fingers, servo linkages, and a bearing-supported wrist around measured component interfaces.</p><div class="research-meta"><span>Fall 2026 – Present</span><span>Duke University · Manipulation project</span></div><p class="status">In progress · CAD prepared for prototype fit checks</p><div class="hero-actions"><a class="button primary" href="#contributions">My contributions ↓</a><a class="button" href="#interfaces">Design details ↓</a></div></div><figure class="evidence-figure "><a href="/images/projects/gripper-wrist/01_three_finger_prototype.png" target="_blank" rel="noopener noreferrer" aria-label="Open Three-finger gripper and wrist CAD at full resolution"><img src="/images/projects/gripper-wrist/01_three_finger_prototype.png" alt="Three-finger gripper and wrist CAD" width="1500" height="1100" loading="eager" /></a><figcaption><strong>Three-finger gripper and wrist CAD</strong><span>Design-stage assembly with a removable bench pedestal. This rendering does not demonstrate physical performance.</span></figcaption></figure></section><nav class="page-index" aria-label="On this page"><a href="#contributions">My contributions</a><a href="#interfaces">Interfaces</a><a href="#validation">Next fit checks</a></nav>
-<section class="section dark" id="contributions"><div class="section-heading"><div><p class="eyebrow">01</p><h2>My Contributions</h2></div><p>Turning actual hardware dimensions into constraints for a prototype assembly.</p></div><div class="contribution-list"><div><span>01</span><p>Measured available hardware and identified fit constraints for the servo, wrist axle, bearings, encoder board, and connecting parts.</p></div><div><span>02</span><p>Iterated the prototype CAD around those constraints, including servo-horn attachment, finger supports, pivot spacing, and encoder mounting.</p></div><div><span>03</span><p>Prepared a staged prototyping approach using interface gauges, a single-finger mechanism, and a bench-mounted wrist before full assembly testing.</p></div></div></section>
-<section class="section" id="interfaces"><div class="section-heading"><div><p class="eyebrow">02</p><h2>Designing the Interfaces</h2></div><p>The assembly combines compliant contact elements with rigid links, supports, and mounting features.</p></div><div class="evidence-grid"><figure class="evidence-figure "><a href="/images/projects/gripper-wrist/03_servo_and_linkage.png" target="_blank" rel="noopener noreferrer" aria-label="Open Servo and finger linkage CAD at full resolution"><img src="/images/projects/gripper-wrist/03_servo_and_linkage.png" alt="Servo and finger linkage CAD" width="1500" height="1100" loading="lazy" /></a><figcaption><strong>Servo and finger linkage CAD</strong><span>Stock servo-horn attachment, a connecting link, and a rocker drive the compliant finger. The finger and linkage still require physical motion checks.</span></figcaption></figure><figure class="evidence-figure "><a href="/images/projects/gripper-wrist/04_wrist_and_encoder.png" target="_blank" rel="noopener noreferrer" aria-label="Open Wrist and encoder mounting CAD at full resolution"><img src="/images/projects/gripper-wrist/04_wrist_and_encoder.png" alt="Wrist and encoder mounting CAD" width="1500" height="1100" loading="lazy" /></a><figcaption><strong>Wrist and encoder mounting CAD</strong><span>Bearing-supported wrist, encoder carrier, and removable bench pedestal. Board outline measurements inform the carrier; encoder operation is not yet validated.</span></figcaption></figure></div><div class="method-grid evidence-findings"><article><h3>Servo attachment</h3><p>The design retains the supplied horn and provides a slotted crank and match-drill option. Physical alignment and retention are fit-check priorities.</p></article><article><h3>Pivot spacing</h3><p>Separate links, spacers, and support geometry allow the moving joints to be checked before the remaining fingers are assembled.</p></article><article><h3>Wrist mounting</h3><p>The bench pedestal allows wrist assembly work before committing to an arm-tip interface. Shaft and bearing dimensions remain explicit design inputs.</p></article></div></section>
-<section class="section" id="validation"><div class="section-heading"><div><p class="eyebrow">03</p><h2>Prototype Fit Checks</h2></div><p>Check individual interfaces before evaluating the complete mechanism.</p></div><figure class="evidence-figure "><a href="/images/projects/gripper-wrist/05_updated_parts_and_fit_checks.png" target="_blank" rel="noopener noreferrer" aria-label="Open Interface gauges and prototype mounting parts at full resolution"><img src="/images/projects/gripper-wrist/05_updated_parts_and_fit_checks.png" alt="Interface gauges and prototype mounting parts" width="1500" height="1100" loading="lazy" /></a><figcaption><strong>Interface gauges and prototype mounting parts</strong><span>CAD views of optional fit gauges and revised components. Printed fit-test results are not yet reported.</span></figcaption></figure><p class="evidence-summary">The planned sequence starts with bearing/shaft and servo-fit gauges, then one side-finger mechanism, followed by wrist assembly and full-system integration. Motion clearance, encoder alignment, and repeated gripping need physical evaluation.</p><div class="callout"><strong>Design scope</strong><p>The compliant fingers follow a Fin-Ray-style concept. This page documents the gripper and wrist development; the separate <a href="/projects/continuum-manipulator/">Continuum Manipulator lifting-dynamics study</a> has its own objectives. Load capacity, sensing accuracy, and grasp reliability are not yet established.</p></div></section><ProjectNavigation slug="gripper-wrist" /></main><SiteFooter /></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width" />
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  <link rel="stylesheet" href="/styles/research.css" />
+  <link rel="stylesheet" href="/styles/evidence.css" />
+  <SiteHead title={title} description={description} path="/projects/gripper-wrist/" />
+</head>
+<body id="top">
+<a class="skip-link" href="#main">Skip to content</a>
+<SiteHeader section="projects" />
+<main id="main">
+  <section class="research-hero">
+    <div>
+      <p class="eyebrow">Duke University · Robotics · Fall 2026</p>
+      <h1>Compliant Gripper &amp; Wrist for a Continuum Arm</h1>
+      <p class="hero-intro">I designed and assembled the end effector for our team’s tendon-driven arm. In this bench demo, the two fingers hold a block as the arm bends back toward upright.</p>
+      <div class="research-meta"><span>My role: gripper and wrist</span><span>Integrated prototype</span></div>
+      <div class="hero-actions"><a class="button primary" href="#bench-demo">Full arm demo ↓</a><a class="button" href="#wrist">Wrist troubleshooting ↓</a></div>
+    </div>
+    <figure class="film">
+      <video controls playsinline preload="none" poster="/media/gripper-wrist/grasp-poster.webp" width="640" height="1138" aria-label="Close-up of the gripper holding a block as the arm straightens" aria-describedby="grasp-caption">
+        <source src="/media/gripper-wrist/grasp-detail.mp4" type="video/mp4" />
+        <a href="/media/gripper-wrist/grasp-detail.mp4">Open the gripper video</a>
+      </video>
+      <figcaption id="grasp-caption"><strong>The grasp in motion · 12 seconds</strong><span>The gray block stays between the black fingers as the arm changes posture. December 3, 2026 · silent clip.</span></figcaption>
+    </figure>
+  </section>
+  <section class="section dark" id="contributions">
+    <div class="section-heading"><div><p class="eyebrow">01 · My contribution</p><h2>Building the hand</h2></div><p>My responsibility was the mechanism at the arm tip: the fingers, their drive linkages, and the wrist that carries them.</p></div>
+    <div class="contribution-list">
+      <div><span>01</span><p>I adapted the finger supports and linkages around the available servo horns and pivots. The printed links connect the horns to the bases of the two Fin Ray–style fingers.</p></div>
+      <div><span>02</span><p>I printed and assembled the gripper and wrist, checked the fits against the hardware, and worked with the team to mount the assembly on the continuum arm.</p></div>
+      <div><span>03</span><p>I traced a hard stop in the wrist to the gripper mounting screws and adjusted their depth so the gear could turn.</p></div>
+    </div>
+  </section>
+  <section class="section" id="bench-demo">
+    <div class="section-heading"><div><p class="eyebrow">02 · Prototype evidence</p><h2>From the bench to the arm</h2></div><p>The bench photo shows how the hand is assembled. The wider video shows what happened once it was mounted on the team’s arm.</p></div>
+    <div class="evidence-grid">
+      <figure class="evidence-figure portrait">
+        <a href="/media/gripper-wrist/assembly.webp"><img src="/media/gripper-wrist/assembly.webp" width="1080" height="1440" loading="lazy" alt="Two black ribbed fingers above printed linkages and the round wrist, held in one hand on the bench" /></a>
+        <figcaption><strong>Assembled prototype · November 23</strong><span>The open hand exposes the linkage pivots and the wrist beneath the palm.</span></figcaption>
+      </figure>
+      <figure class="film">
+        <video controls playsinline preload="none" poster="/media/gripper-wrist/arm-poster.webp" width="640" height="1138" aria-label="Wide view of the integrated arm and gripper moving between bent and upright postures" aria-describedby="arm-caption">
+          <source src="/media/gripper-wrist/arm-demo.mp4" type="video/mp4" />
+          <a href="/media/gripper-wrist/arm-demo.mp4">Open the full arm video</a>
+        </video>
+        <figcaption id="arm-caption"><strong>Integrated demonstration · December 3</strong><span>Watch the hand move with the arm as it straightens and bends back toward the block fixture. Full sequence, about 32 seconds, without audio.</span></figcaption>
+      </figure>
+    </div>
+    <p class="evidence-summary">This run shows the gripper holding an object during arm motion. It does not establish a maximum payload, a grasp success rate, or powered wrist-roll accuracy.</p>
+  </section>
+  <section class="section" id="wrist">
+    <div class="section-heading"><div><p class="eyebrow">03 · Mechanical iteration</p><h2>What stopped the wrist gear</h2></div><p>The flexible shaft drives a pair of equal-size gears at the wrist. The gears turned freely on their own, but the assembled wrist caught partway through a turn.</p></div>
+    <div class="evidence-grid">
+      <figure class="evidence-figure">
+        <a href="/media/gripper-wrist/wrist-gears.png"><img loading="lazy" src="/media/gripper-wrist/wrist-gears.png" width="1100" height="720" alt="Wrist CAD with the upper deck removed, exposing the two meshing gears" /></a>
+        <figcaption><strong>Wrist transmission · CAD detail</strong><span>The shaft-side input gear drives the wrist output gear. Both have 20 teeth, giving a 1:1 ratio.</span></figcaption>
+      </figure>
+      <div class="copy">
+        <h3>Changing the tooth clearance</h3>
+        <p>I tried a reprinted input gear with more clearance at the teeth. It meshed worse than the original, so I put the original gear back in.</p>
+        <h3>Finding the interference</h3>
+        <p>The screws joining the gripper base to the wrist were too long. Their tips extended into the gear’s path. I backed them out just enough to clear the gear, and the wrist could turn past the point where it had stopped.</p>
+        <p>The drive still slipped occasionally, but the wrist was usable for our initial tests.</p>
+      </div>
+    </div>
+    <p class="evidence-summary">For the team’s separate work on arm deformation under load, see the <a class="text-link" href="/projects/continuum-manipulator/">continuum manipulator study</a>.</p>
+  </section>
+  <ProjectNavigation slug="gripper-wrist" />
+</main>
+<SiteFooter />
+</body>
+</html>
+<style>
+  .film { width: 100%; max-width: 25rem; justify-self: center; }
+  .film video { display: block; width: auto; max-width: 100%; height: auto; max-height: 28rem; margin: 0 auto; border-radius: .8rem; background: #201d28; }
+  .text-link { text-decoration: underline; text-underline-offset: .18em; }
+</style>
